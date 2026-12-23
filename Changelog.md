@@ -1,6 +1,13 @@
 # EasyAutoLootEnabler Changelog
 All notable changes to this project will be documented in this file.
 
+## Version 1.22
+
+- Target Retail 12.1.7 (interface 120107); validated with mock regression tests, not in-game. Update existing Classic client interface values to their current builds.
+- Correct the case-sensitive manual changelog and packaging exclusion.
+- Add modern and legacy CVar login regression checks.
+- Include the existing repository license and exclude development tests from the runtime package.
+
 ## Version 1.0 (2024-02-10):
 - Initial release of EasyAutoLootEnabler.
 - Automatically enables auto loot upon logging into the game.

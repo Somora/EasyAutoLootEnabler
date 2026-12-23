@@ -1,6 +1,6 @@
 ﻿package-as: EasyAutoLootEnabler
 
-manual-changelog: CHANGELOG.md
+manual-changelog: Changelog.md
 
 ignore:
   - .git
@@ -8,6 +8,6 @@ ignore:
   - .gitattributes
   - .gitignore
   - .pkgmeta
-  - CHANGELOG.md
-  - LICENSE
+  - Changelog.md
   - README.md
+  - tests

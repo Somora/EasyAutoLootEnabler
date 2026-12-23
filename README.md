@@ -18,9 +18,9 @@ Once installed and enabled, the addon automatically turns on the `autoLootDefaul
 
 ## Compatibility
 
-- Retail 12.1.5: interface `120105`.
-- Classic Era: interface `11507`.
-- Mists of Pandaria Classic: interface `50500`.
+- Retail 12.1.7: interface `120107`.
+- Classic Era: interface `11509`.
+- Mists of Pandaria Classic: interface `50504`.
 - WoW Forever 1.60.1 (live): interface `16001`, with a dedicated `_Camelot.toc` manifest and a fallback in the base manifest.
 
 WoW Forever support has not yet been verified in game. After installing, restart the client, disable auto loot, then log in and confirm that the addon enables it. Log in again with auto loot already enabled to confirm that no message is printed.
