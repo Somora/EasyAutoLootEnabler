@@ -1,6 +1,12 @@
 # EasyAutoLootEnabler Changelog
 All notable changes to this project will be documented in this file.
 
+## Version 1.23
+
+- Add per-character enforcement opt-out and silent notification preference.
+- Add optional one-time restoration after a matching CVar change, avoiding repeated competing writes.
+- Add slash commands and regression coverage for persistent preferences, silent mode and restoration guard.
+
 ## Version 1.22
 
 - Target Retail 12.1.7 (interface 120107); validated with mock regression tests, not in-game. Update existing Classic client interface values to their current builds.

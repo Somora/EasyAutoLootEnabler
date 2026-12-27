@@ -1,7 +1,8 @@
 ## Interface: 16001
 ## Title: Somora's EasyAutoLootEnabler
-## Version: 1.22
+## Version: 1.23
 ## Author: Somora
 ## Notes: This AddOn auto enables the auto loot feature on your character.
+## SavedVariablesPerCharacter: EasyAutoLootEnablerDB
 
 EasyAutoLootEnabler.lua
